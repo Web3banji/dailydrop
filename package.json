@@ -1,0 +1,15 @@
+{
+  "name": "dailydrop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Telegram memory inbox backed by 1Claw vault",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/oneclaw.js && node --check src/bot.js && node --check src/config.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
